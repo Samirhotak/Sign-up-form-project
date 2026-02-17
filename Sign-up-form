@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Project Sign Up Form</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+ 
+  <h1 id="page-title">Join Our Starter Club</h1>
+
+
+  
+ 
+<img src=".a_simple_rectangular_placeholder_logo_with_a.jpeg" 
+     alt="Placeholder Logo" 
+     class="logo">
+
+
+  <hr /> 
+
+  
+  <div class="form-wrap">
+    
+    <form
+      id="signupForm"
+      action="https://script.google.com/macros/s/AKfycbz6cewkwC6P68-qotOokhBb_v1Zxr3aozRItX-rFramd4p_7R3XzwHLj7o1mN-6Okez/exec"
+      method="POST"
+      target="_self"
+      novalidate
+    >
+      
+
+      
+      <div class="field">
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" name="fullName" required />
+      </div>
+
+     
+      <div class="field">
+        <label for="age">Age</label>
+        <input type="number" id="age" name="age" min="0" max="120" />
+      </div>
+
+      
+      <div class="field">
+        <label for="startDate">Preferred Start Date</label>
+        <input type="date" id="startDate" name="startDate" />
+      </div>
+
+     
+      <fieldset class="field">
+        <legend>Membership Level</legend>
+        <label class="radio">
+          <input type="radio" name="level" value="basic" /> Basic
+        </label>
+        
+        <label class="radio">
+          <input type="radio" name="level" value="pro" /> Pro
+        </label>
+        
+        <label class="radio">
+          <input type="radio" name="level" value="vip" /> VIP
+        </label>
+      </fieldset>
+
+      
+      <div class="field">
+        <label for="favColor">Favorite Color (NEW input type)</label>
+        <input type="color" id="favColor" name="favColor" value="#3366ff" />
+      </div>
+
+    
+
+      <!-- Submit button that uses this link to send data to the Google Sheet (required) -->
+      <div class="actions">
+        <button type="submit" id="submitBtn">Submit</button>
+      </div>
+    </form>
+  </div>
+
+  <p class="tiny-note">*After you click submit, check the class Google Sheet to see your row appear.*</p>
+</body>
+</html>
+/* Element selectors */
+body {
+  font-family: system-ui, Arial, sans-serif;
+  background-color: #f7fafc;      
+  color: #111827;
+  margin: 0;
+  padding: 16px;
+}
+
+h1 {
+  color: #1f2937;                 
+  margin: 0 0 8px 0;
+  font-size: 1.6rem;
+}
+
+hr {
+  border: 0;
+  border-top: 2px solid #d1d5db;
+  margin: 12px 0 16px;
+}
+
+
+
+
+
+
+
+
+.form-wrap {
+  background: #ffffff;            /
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 16px;
+  max-width: 420px;
+}
+
+.field {
+  margin-bottom: 12px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.radio {
+  margin-right: 12px;
+}
+
+/* ID selector */
+#page-title {
+  border-left: 4px solid #3b82f6;
+  padding-left: 8px;
+}
+
+
+input[type="text"],
+input[type="number"],
+input[type="date"],
+input[type="color"] {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+}
+
+.actions {
+  margin-top: 16px;
+}
+
+#submitBtn {
+  background: #3b82f6;
+  color: #ffffff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#submitBtn:hover {
+  background: #2563eb;
+}
+
+
+.tiny-note {
+  font-size: 0.85rem;
+  color: #4b5563;
+}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Project Sign Up Form</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+ 
+  <h1 id="page-title">Join Our Starter Club</h1>
+
+
+  <img src="Compony-logo.jpeg" alt="Simpl-logo"
+  width="200"
+  height="200">
+ 
+
+  <hr /> 
+
+  
+  <div class="form-wrap">
+    
+    <form
+      id="signupForm"
+      action="https://script.google.com/macros/s/AKfycbz6cewkwC6P68-qotOokhBb_v1Zxr3aozRItX-rFramd4p_7R3XzwHLj7o1mN-6Okez/exec"
+      method="POST"
+      target="_self"
+      novalidate
+    >
+      
+
+      
+      <div class="field">
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" name="fullName" required />
+      </div>
+
+     
+      <div class="field">
+        <label for="age">Age</label>
+        <input type="number" id="age" name="age" min="0" max="120" />
+      </div>
+
+      
+      <div class="field">
+        <label for="startDate">Preferred Start Date</label>
+        <input type="date" id="startDate" name="startDate" />
+      </div>
+
+     
+      <fieldset class="field">
+        <legend>Membership Level</legend>
+        <label class="radio">
+          <input type="radio" name="level" value="basic" /> Basic
+        </label>
+        <label class="radio">
+          <input type="radio" name="level" value="pro" /> Pro
+        </label>
+        <label class="radio">
+          <input type="radio" name="level" value="vip" /> VIP
+        </label>
+      </fieldset>
+
+      
+      <div class="field">
+        <label for="favColor">Favorite Color (NEW input type)</label>
+        <input type="color" id="favColor" name="favColor" value="#3366ff" />
+      </div>
+
+    
+
+      <!-- Submit button that uses this link to send data to the Google Sheet (required) -->
+      <div class="actions">
+        <button type="submit" id="submitBtn">Submit</button>
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>
